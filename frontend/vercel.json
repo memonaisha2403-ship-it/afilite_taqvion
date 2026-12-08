@@ -1,0 +1,1 @@
+{"cleanUrls":true,"buildCommand":"node build.js","outputDirectory":"dist","headers":[{"source":"/(config.js|sw.js)","headers":[{"key":"Cache-Control","value":"no-cache, must-revalidate"}]}]}
